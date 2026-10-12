@@ -10,7 +10,7 @@
 ## Requirements and Datasets
 - Same as [IRRA](https://github.com/anosorae/IRRA)
 
-## Training and Evaluation
+## Training and Evaluation (This is not the final version.)
 
 ### Training new models
 
