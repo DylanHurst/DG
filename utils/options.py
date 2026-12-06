@@ -2,6 +2,7 @@ import argparse
 
 import os
 
+
 def get_args():
     cfg = int(os.environ.get("CONFIG_MODULE", 0))  #set CONFIG_MODULE 0 ,1 or 2
     print("CONFIG_MODULE =", cfg)
@@ -20,7 +21,7 @@ def get_args():
         parser.add_argument("--output_dir", default="output")
         parser.add_argument("--log_period", default=100)
         parser.add_argument("--eval_period", default=1)
-        parser.add_argument("--val_dataset", default="test") # use val set when evaluate, if test use test set
+        parser.add_argument("--val_dataset", default="val") # use val set when evaluate, if test use test set
         parser.add_argument("--resume", default=False, action='store_true')
         parser.add_argument("--resume_ckpt_file", default="", help='resume from ...')
         parser.add_argument("--s", default=1, type=int)

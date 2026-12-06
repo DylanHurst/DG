@@ -12,7 +12,6 @@ import os
 import torch.nn.functional as F
 import logging
 
-
 def rank(similarity, q_pids, g_pids, max_rank=10, get_mAP=True):
     if get_mAP:
         indices = torch.argsort(similarity, dim=1, descending=True)
